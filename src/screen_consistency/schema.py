@@ -10,7 +10,7 @@ SCORE_MIN, SCORE_MAX = 0, 10
 TOTAL_MAX = SCORE_MAX * len(SCORE_DIMS)
 
 # 三档结论。语义：证无 ≠ 证有——"通过初筛"只表示未发现不通过理由，
-# 不等同于"老板一定认可"，详见 docs/methodology.md。
+# 不等同于"老板一定认可"，详见实现注释。
 RECOMMENDATIONS = ("通过初筛", "待定", "不匹配")
 # 严重度序号：越大越"通过"，用于封顶（当前 > 上限时才降档）。
 # 不匹配=0 < 待定=1 < 通过初筛=2
